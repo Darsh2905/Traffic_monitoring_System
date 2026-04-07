@@ -1,0 +1,50 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# Databases & Media
+*.sqlite3
+*.db
+anpr.db
+*.jpg
+*.jpeg
+*.png
+*.mp4
+outputs/
+
+# Machine Learning & AI
+*.pt
+*.onnx
+*.weights
+*.h5
+runs/
+weights/
+datasets/
+dataset_merged/
+License-Plate-Object-Detection-*/
+
+# Node & Frontend
+node_modules/
+dist/
+build/
+.npm/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
